@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/main.css" />
+    <title>Storage and Cookies</title>
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Storage and Cookies</h1>
+      <h2>Mortal Enemies</h2>
+    </header>
+    <section class="instructions">
+      <h2>Instructions</h2>
+      <p>Hey there. I sense that you have some mortal enemies and want to keep track of them and the reasons they wronged you.</p>
+      <p>All you need to do is complete the form below and click the SAVE button. The enemy and your reason for adding them to the list will be saved for your next visit.</p>
+    </section>
+    <form method="get" action="#">
+      <p class="formbox">
+        <label for="person">Person</label>
+        <input type="text" id="person" name="person" />
+      </p>
+      <p class="formbox">
+        <label for="reason">Reason</label>
+        <input type="text" id="reason" name="reason" />
+      </p>
+      <p class="formbox actions">
+        <button id="btnSave">Save Mortal Enemy</button>
+      </p>
+    </form>
+    <section class="feedback"></section>
+    <main>
+      <h2>Enemies List</h2>
+      <ol class="enemies">
+        <li class="enemies__person">
+          <h3>Full Name</h3>
+          <p>Stuck their chocolate in my peanut butter.</p>
+          <p><span class="delete">&nbsp;</span></p>
+        </li>
+        <li class="enemies__person">
+          <h3>Full Name</h3>
+          <p>Stuck their chocolate in my peanut butter.</p>
+          <p><span class="delete">&nbsp;</span></p>
+        </li>
+        <li class="enemies__person">
+          <h3>Full Name</h3>
+          <p>Stuck their chocolate in my peanut butter.</p>
+          <p><span class="delete">&nbsp;</span></p>
+        </li>
+      </ol>
+    </main>
+  </body>
+</html>

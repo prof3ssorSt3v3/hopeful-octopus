@@ -1,0 +1,115 @@
+:root {
+  --ff-primary: 'Noto Sans', sans-serif;
+  --ff-secondary: 'Noto Serif', serif;
+
+  --primary: hsl(240, 50%, 50%);
+  --primary-txt: hsl(240, 50%, 90%);
+  --grey-dark: #333;
+  --grey-dark-md: #555;
+  --grey-light-md: #aaa;
+  --grey-light: #eee;
+
+  --radius: 0.5rem;
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  font-family: var(--ff-primary);
+  font-weight: 300;
+  min-height: 120vh;
+  padding: 0;
+  margin: 0;
+}
+:is(h1, h2, h3, h4) {
+  font-family: var(--ff-secondary);
+  color: var(--grey-dark);
+  margin-block: 0;
+  font-weight: 300;
+  letter-spacing: 2px;
+}
+header {
+  background-color: var(--primary);
+  padding-block: 2rem;
+
+  h1,
+  h2 {
+    color: var(--primary-txt);
+    padding: 0.5rem 2rem;
+  }
+}
+
+form {
+  border-block-start: 1px solid var(--grey-dark);
+  border-block-end: 1px solid var(--grey-dark);
+  padding-inline: 2rem;
+}
+input[type='text'] {
+  padding-block: 0.25rem;
+  padding-inline: 1ch;
+}
+.formbox {
+  max-width: 45rem;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 1rem;
+}
+.formbox.actions button {
+  grid-column: 2 / -1;
+  background-color: var(--primary);
+  color: var(--primary-txt);
+  padding-block: 0.5rem;
+  border: none;
+}
+.feedback:not(:empty) {
+  margin-block: 2rem;
+  padding-inline: 2rem;
+}
+main {
+  padding: 1rem 2rem 1rem 1rem;
+}
+.enemies {
+  max-width: 45rem;
+  margin-inline-start: 0;
+  padding-inline-start: 0;
+  margin-block: 1rem;
+}
+.enemies__person {
+  display: grid;
+  grid-template-columns: 2fr 3fr 1fr;
+  align-items: center;
+  gap: 1rem;
+
+  & > h3 {
+    color: var(--primary);
+    padding-inline-start: 1rem;
+  }
+  & > p {
+    color: var(--grey-dark-md);
+    padding-inline-start: 1rem;
+  }
+  & > p:last-of-type {
+    display: flex;
+    justify-content: end;
+    padding-inline-end: 1rem;
+  }
+}
+.enemies__person:nth-of-type(odd) {
+  background-color: var(--grey-light);
+}
+.delete {
+  display: block;
+  width: 40px;
+  height: 40px;
+  background: right center / contain no-repeat url(../img/delete.svg);
+  text-align: right;
+}
+.delete:hover {
+  cursor: pointer;
+  outline: 1px solid var(--grey-dark-md);
+  text-align: right;
+}
+.instructions {
+  padding: 1rem 2rem;
+}
