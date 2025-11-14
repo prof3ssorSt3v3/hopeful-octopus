@@ -10,7 +10,7 @@
     <title>Storage and Cookies</title>
     <script type="module" src="js/main.js"></script>
   </head>
-  <body>
+  <body id="home">
     <header>
       <h1>Storage and Cookies</h1>
       <h2>Mortal Enemies</h2>
@@ -23,11 +23,11 @@
     <form method="get" action="#">
       <p class="formbox">
         <label for="person">Person</label>
-        <input type="text" id="person" name="person" />
+        <input type="text" id="person" name="person" required maxlength="20" />
       </p>
       <p class="formbox">
         <label for="reason">Reason</label>
-        <input type="text" id="reason" name="reason" />
+        <input type="text" id="reason" name="reason" required minlength="15" />
       </p>
       <p class="formbox actions">
         <button id="btnSave">Save Mortal Enemy</button>
@@ -37,7 +37,7 @@
     <main>
       <h2>Enemies List</h2>
       <ol class="enemies">
-        <li class="enemies__person">
+        <!-- <li class="enemies__person">
           <h3>Full Name</h3>
           <p>Stuck their chocolate in my peanut butter.</p>
           <p><span class="delete">&nbsp;</span></p>
@@ -51,7 +51,7 @@
           <h3>Full Name</h3>
           <p>Stuck their chocolate in my peanut butter.</p>
           <p><span class="delete">&nbsp;</span></p>
-        </li>
+        </li> -->
       </ol>
     </main>
   </body>
