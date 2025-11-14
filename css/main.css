@@ -28,6 +28,10 @@ body {
   margin-block: 0;
   font-weight: 300;
   letter-spacing: 2px;
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }
 header {
   background-color: var(--primary);
